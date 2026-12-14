@@ -1,0 +1,15 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2 # To launch fastapi servers
+jinja2==3.1.6 # For HTML css template in fastapi
+pydantic-settings==2.8.1 # For managing configs
+boto3==1.37.38  # Managing aws services
+psycopg[binary,pool]==3.2.6 # postgres sql
+pypdf==5.4.0 # PDF documents
+python-docx==1.1.2
+httpx==0.28.1 # Bedrock requests send
+langgraph>=0.2, <2
+pinecone>=5, <9
+
+python-dotenv==1.0.1
+
+glassflow-rius>=1.0,<2.0
